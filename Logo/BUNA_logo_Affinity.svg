@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>BUNA monogram</title>
+<g fill="none" stroke="#7D9075" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M177 322 L177 151 C177 130 192 115 211 115 C239 115 261 139 261 169 C261 193 248 210 220 223 C252 232 268 252 268 280 C268 312 245 338 213 338 C191 338 177 326 177 306" transform="translate(0 0)"/>
+</g>
+<path d="M202 130 C221 168 219 195 207 223 C196 251 204 280 225 322" fill="none" stroke="#1C1C1C" stroke-width="7" stroke-linecap="round"/>
+<circle cx="284" cy="194" r="10" fill="#7D9075"/>
+</svg>
