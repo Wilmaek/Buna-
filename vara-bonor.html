@@ -8,8 +8,7 @@
     </head>
 
 <body>
-    <nav>
-         <nav class="site-nav" aria-label="Huvudmeny">
+        <nav class="site-nav" aria-label="Huvudmeny">
         <div class="nav-links">
             <a href="index.html">Startsida</a>
             <a href="omoss.html">Om oss</a>
@@ -23,9 +22,9 @@
             <strong>Hitta hit</strong>
             <span>Kaffegränd 4, 753 10 Uppsala</span>
         </div>
-    </nav>
+        </nav>
         
-    </nav>
+   <main>
     <section>
         <article>
             <h1>Våra bönor</h1>
@@ -73,4 +72,19 @@
         <img src="Bilder/peru-cajamarca.jpg" alt="Peru Cajamarca" width="350" height="233">
         </article>
     </section>
+</main>
+   <script>
+        const navigation = document.querySelector('.site-nav');
+
+        function updateNavigation() {
+            if (window.scrollY > 160) {
+                navigation.classList.add('is-compact');
+            } else if (window.scrollY < 40) {
+                navigation.classList.remove('is-compact');
+            }
+        }
+
+        window.addEventListener('scroll', updateNavigation, { passive: true });
+        updateNavigation();
+    </script>
 </body>
