@@ -234,26 +234,27 @@ main > section:first-child {
 }
 
 .omossrubrik {
-    align-items: center;
+    text-align: center;
 }
 
 .bunabeskrivning {
-    align-items: center;
+    text-align: center;
     border-bottom: 1px #ddd9d5;
 }
 
 .engelskbeskrivning {
-    align-items: center;
+    text-align: center;
     border-bottom: 1px #ddd9d5;
 }
 
 .engelskinformation {
-    align-items: center;
+    text-align: center;
     border-bottom: 1px #ddd9d5;
 }
 
 .bilderomoss {
     border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
+    display: flex;       /* Används för att placera bilderna brevid varandra */
 }
 
 @media (prefers-reduced-motion: reduce) {
