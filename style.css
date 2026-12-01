@@ -244,7 +244,7 @@ main > section:first-child {
 
 .engelskbeskrivning {
     text-align: center;
-    border-bottom: 1px #ddd9d5;
+    border-bottom: 1px #0000;
 }
 
 .engelskinformation {
@@ -255,6 +255,9 @@ main > section:first-child {
 .bilderomoss {
     border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
     display: flex;       /* Används för att placera bilderna brevid varandra */
+    max-width: 100%;     /* Vill inte att bilderna ska vara större än skärmen */
+    width: 800px;
+    height: 450px;     /*noterade att bilderna inte hade samma storlek efter redigering i affinity */
 }
 
 @media (prefers-reduced-motion: reduce) {
