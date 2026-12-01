@@ -239,25 +239,31 @@ main > section:first-child {
 
 .bunabeskrivning {
     text-align: center;
-    border-bottom: 1px #ddd9d5;
+    border-bottom: 1px solid #ddd9d5;
 }
 
 .engelskbeskrivning {
     text-align: center;
-    border-bottom: 1px #0000;
+    border-bottom: 1px solid #ddd9d5;
 }
 
 .engelskinformation {
     text-align: center;
-    border-bottom: 1px #ddd9d5;
+    border-bottom: 1px solid #ddd9d5;
 }
 
 .bilderomoss {
-    border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
     display: flex;       /* Används för att placera bilderna brevid varandra */
     max-width: 100%;     /* Vill inte att bilderna ska vara större än skärmen */
-    width: 800px;
-    height: 450px;     /*noterade att bilderna inte hade samma storlek efter redigering i affinity */
+    aspect-ratio: 4/3;   /* Korrigerar bild storleken */
+}
+
+.kant {
+    border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
+}
+
+.andrakanten {
+    border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
 }
 
 @media (prefers-reduced-motion: reduce) {
