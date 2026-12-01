@@ -233,6 +233,29 @@ main > section:first-child {
     outline-offset: 3px;
 }
 
+.omossrubrik {
+    align-items: center;
+}
+
+.bunabeskrivning {
+    align-items: center;
+    border-bottom: 1px #ddd9d5;
+}
+
+.engelskbeskrivning {
+    align-items: center;
+    border-bottom: 1px #ddd9d5;
+}
+
+.engelskinformation {
+    align-items: center;
+    border-bottom: 1px #ddd9d5;
+}
+
+.bilderomoss {
+    border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
+}
+
 @media (prefers-reduced-motion: reduce) {
     .site-nav,
     .site-nav .site-logo,
