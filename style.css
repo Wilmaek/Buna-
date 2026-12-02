@@ -266,7 +266,54 @@ main > section:first-child {
     border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
 }
 
-@media (prefers-reduced-motion: reduce) {
+.varabonorrubrik {
+text-align: center;
+}
+
+.varabonorbeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.etiopienrubrik {
+    text-align: center;
+}
+
+.etipoienbeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.kenyarubrik {
+    text-align: center;
+}
+
+.kenyabeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.colombiarubrik {
+    text-align: center;
+}
+
+.colombiabeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.perurubrik {
+    text-align: center;
+}
+
+.perubeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+
+
+@media (prefers-reduced-motion: reduce) 
     .site-nav,
     .site-nav .site-logo,
     .site-nav a {
