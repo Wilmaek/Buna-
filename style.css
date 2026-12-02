@@ -311,6 +311,23 @@ text-align: center;
     border-bottom: 1px solid #ddd9d5;
 }
 
+.smaker {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px 0;
+}
+
+.smaker + img {
+    margin-top: 20px;
+}
+
+.smaker span {
+    background-color: #f7f3ee;
+    border-radius: 50px;
+    padding: 5px 10px;
+    color: #2e1c14;
+
 
 
 @media (prefers-reduced-motion: reduce) 
