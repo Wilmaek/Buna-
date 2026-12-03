@@ -256,6 +256,7 @@ main > section:first-child {
     display: flex;       /* Används för att placera bilderna brevid varandra */
     align-items: center; /* centrerar vertikalt */
     justify-content: center; /* centrerar horisontelt */
+    border-bottom: 1px solid #ddd9d5;
 }
 
 .kant {
@@ -265,6 +266,11 @@ main > section:first-child {
 .andrakanten {
     border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
 }
+
+.footeromoss {
+    align-items: center;
+}
+
 
 .varabonorrubrik {
 text-align: center;
