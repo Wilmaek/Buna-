@@ -233,6 +233,122 @@ main > section:first-child {
     outline-offset: 3px;
 }
 
+.omossrubrik {
+    text-align: center;
+}
+
+.bunabeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.engelskbeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.engelskinformation {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.bilderomoss {
+    display: flex;       /* Används för att placera bilderna brevid varandra */
+    align-items: center; /* centrerar vertikalt */
+    justify-content: center; /* centrerar horisontelt */
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.kant {
+    border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
+}
+
+.andrakanten {
+    border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
+}
+
+.footeromoss {
+    align-items: center;
+}
+
+
+.varabonorrubrik {
+text-align: center;
+}
+
+.varabonorbeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.etiopienrubrik {
+    text-align: center;
+}
+
+.etiopienbeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.kenyarubrik {
+    text-align: center;
+}
+
+.kenyabeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.colombiarubrik {
+    text-align: center;
+}
+
+.colombiabeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.perurubrik {
+    text-align: center;
+}
+
+.perubeskrivning {
+    text-align: center;
+    border-bottom: 1px solid #ddd9d5;
+}
+
+.smaker {
+    display: flex; /*placerar smakerna bredvid varandra*/
+    justify-content: center;
+    gap: 25px; /*mellanrum mellan rutorna*/
+    margin-top: 20px 0; /*avstånd från ovan samt höger/vänster*/
+}
+
+.smaker + img {
+    margin-top: 20px; /*avstånd från bilderna*/
+}
+
+.smaker span {
+    background-color: #f7f3ee;
+    border-radius: 50px;
+    padding: 5px 10px;
+    color: #2e1c14;
+    box-shadow: 0 4px 16px rgb(46 28 20 / 8%); /*skugga runt smakrutorna för att skapa mer dimension*/
+}
+
+.smaker span:not(:last-child)::after { /*sista rutan påverkas inte*/
+    content: "•";
+    position: absolute; /*placerar punkterna på en bestämd plats*/
+    right: -12px;
+    color: #c88a58;
+}
+
+.smaker span {
+    position: relative;
+}
+
+
+
 @media (prefers-reduced-motion: reduce) {
     .site-nav,
     .site-nav .site-logo,
