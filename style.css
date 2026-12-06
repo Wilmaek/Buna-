@@ -428,14 +428,22 @@ text-align: center;
 }
 
 .bonbilder {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
     gap: 10px;
+    justify-content: center;
 }
 
 .bonbilder img {
     width: 200px;
     max-width: 100%;
     height: auto;
+}
+
+.bonbilder .smaker {
+    grid-column: 1 / -1;
+    justify-content: center;
+    margin: 10px 0 0;
 }
 
 
