@@ -429,13 +429,13 @@ text-align: center;
 
 .bonbilder {
     display: grid;
-    grid-template-columns: repeat(2, 200px);
+    grid-template-columns: repeat(2, 300px);
     gap: 10px;
     justify-content: center;
 }
 
 .bonbilder img {
-    width: 200px;
+    width: 300px;
     max-width: 100%;
     height: auto;
 }
