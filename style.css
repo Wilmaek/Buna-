@@ -354,35 +354,35 @@ text-align: center;
 }
 
 .etiopienrubrik {
-    text-align: center;
+    text-align: left;
 }
 
 .etiopienbeskrivning {
-    text-align: center;
+    text-align: left;
 }
 
 .kenyarubrik {
-    text-align: center;
+    text-align: left;
 }
 
 .kenyabeskrivning {
-    text-align: center;
+    text-align: left;
 }
 
 .colombiarubrik {
-    text-align: center;
+    text-align: left;
 }
 
 .colombiabeskrivning {
-    text-align: center;
+    text-align: left;
 }
 
 .perurubrik {
-    text-align: center;
+    text-align: left;
 }
 
 .perubeskrivning {
-    text-align: center;
+    text-align: left;
 }
 
 .smaker {
@@ -424,6 +424,7 @@ text-align: center;
 
 .bontext {
     width: 50%;
+    text-align: left;
 }
 
 .bonbilder {
