@@ -415,6 +415,28 @@ text-align: center;
     position: relative;
 }
 
+.bonavsnitt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.bontext {
+    width: 50%;
+}
+
+.bonbilder {
+    display: flex;
+    gap: 10px;
+}
+
+.bonbilder img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+}
+
 
 
 @media (prefers-reduced-motion: reduce) {
