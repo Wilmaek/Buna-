@@ -376,4 +376,11 @@ text-align: center;
 MENY
 ================ */
 
-.coffe-benas
+.coffe-beans {
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0;
+}
