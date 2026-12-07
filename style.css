@@ -67,7 +67,7 @@ main > section:first-child {
 }
 
 .home-page main p {
-    max-width: 60ch;
+    max-width: 500px;
     margin: 0 auto 1.5rem;
     font-size: 1.0625rem;
     line-height: 1.8;
