@@ -350,44 +350,42 @@ text-align: center;
 }
 
 .varabonorbeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    max-width: 550px;
+    margin: 0 auto;
+    text-align: left;
+    line-height: 1.2;
 }
 
 .etiopienrubrik {
-    text-align: center;
+    text-align: left;
 }
 
 .etiopienbeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
 }
 
 .kenyarubrik {
-    text-align: center;
+    text-align: left;
 }
 
 .kenyabeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
 }
 
 .colombiarubrik {
-    text-align: center;
+    text-align: left;
 }
 
 .colombiabeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
 }
 
 .perurubrik {
-    text-align: center;
+    text-align: left;
 }
 
 .perubeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
 }
 
 .smaker {
@@ -418,6 +416,37 @@ text-align: center;
 
 .smaker span {
     position: relative;
+}
+
+.bonavsnitt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.bontext {
+    width: 50%;
+    text-align: left;
+}
+
+.bonbilder {
+    display: grid;
+    grid-template-columns: repeat(2, 300px);
+    gap: 10px;
+    justify-content: center;
+}
+
+.bonbilder img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+.bonbilder .smaker {
+    grid-column: 1 / -1;
+    justify-content: center;
+    margin: 10px 0 0;
 }
 
 
