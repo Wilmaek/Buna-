@@ -362,11 +362,9 @@ main > section:first-child {
     border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
 }
 
-.footeromoss {
-    text-align: center;
-}
-
-.varabonorrubrik {
+.footeromoss,
+.varabonorrubrik
+ {
     text-align: center;
 }
 
