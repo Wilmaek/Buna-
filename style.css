@@ -94,8 +94,21 @@ main > section:first-child {
     text-align: center;
 }
 
+.home-page section[aria-labelledby="ta-med-hem"] {
+    padding-block: 4rem 3rem;
+    border-bottom: none;
+}
+
+.home-page #ta-med-hem {
+    margin-top: 0;
+}
+
 .home-page section[aria-labelledby="ta-med-hem"] p {
     max-width: 80ch;
+}
+
+.home-page section[aria-labelledby="ta-med-hem"] p:last-child {
+    margin-bottom: 0;
 }
 
 .home-page .coffee-intro-text {
