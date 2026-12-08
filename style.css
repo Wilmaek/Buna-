@@ -313,25 +313,32 @@ main > section:first-child {
 }
 
 .bunabeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
+    border-bottom: 1px solid #a45d33;
+    max-width: 500px;
+    margin: 0 auto;
+
 }
 
 .engelskbeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
+    border-bottom: 1px solid #a45d33;
+    max-width: 500px;
+    margin: 0 auto;
 }
 
 .engelskinformation {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
+    border-bottom: 1px solid #a45d33;
+    max-width: 500px;
+    margin: 0 auto;
 }
 
 .bilderomoss {
     display: flex;       /* Används för att placera bilderna brevid varandra */
     align-items: center; /* centrerar vertikalt */
     justify-content: center; /* centrerar horisontelt */
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
 .kant {
@@ -343,7 +350,7 @@ main > section:first-child {
 }
 
 .footeromoss {
-    align-items: center;
+    text-align: center;
 }
 
 .varabonorrubrik {
@@ -401,10 +408,10 @@ main > section:first-child {
 }
 
 .smaker span {
-    background-color: #f7f3ee;
+    background-color: #a45d33;
     border-radius: 50px;
     padding: 5px 10px;
-    color: #2e1c14;
+    color: #fdf9f4;
     box-shadow: 0 4px 16px rgb(46 28 20 / 8%); /*skugga runt smakrutorna för att skapa mer dimension*/
 }
 
@@ -412,7 +419,7 @@ main > section:first-child {
     content: "•";
     position: absolute; /*placerar punkterna på en bestämd plats*/
     right: -12px;
-    color: #c88a58;
+    color: #a45d33;
 }
 
 .smaker span {
