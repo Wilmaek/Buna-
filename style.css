@@ -577,6 +577,7 @@ html {
     margin-bottom: 30px;
 }
 
+/* Ger menysektionerna samma maxbredd och centrerar dem */
 .kaffe-meny,
 .matcha-hojicha-meny,
 .fika {
@@ -592,6 +593,8 @@ html {
 }
 
 /* PRODUKTER - kaffe, fika och bönor */
+
+/* Placerar produktbild, information och pris bredvid varandra */
 .produkt {
     display: flex;
     align-items: center;
@@ -604,6 +607,7 @@ html {
     border-bottom: none;
 }
 
+/* Beskär bilderna så att de får ett enhetligt format */
 .produkt img {
     width: 180px;
     height: 80px;
@@ -620,6 +624,8 @@ html {
 }
 
 /* TEXT OCH RUBRIKER */
+
+/* Låter texten anpassa sig efter utrymmet mellan bild och pris */
 .kaffe-info,
 .te-info,
 .fika-info {
@@ -638,6 +644,8 @@ html {
 }
 
 /* PRIS */
+
+/* Placerar priset längst till höger och håller det på en rad */
 .pris {
     display: flex;
     align-items: center;
@@ -668,6 +676,7 @@ html {
     margin-bottom: 12px;
 }
 
+/* Fördelar tilläggen jämnt över menyn */
 .kaffe-tillagg ul {
     display: flex;
     justify-content: space-between;
@@ -704,6 +713,7 @@ html {
     border-radius: 6px;
 }
 
+/* Placerar tedryckerna under varandra */
 .te-produkter {
     display: flex;
     flex-direction: column;
@@ -713,6 +723,7 @@ html {
     gap: 20px;
 }
 
+/* Placerar dryckens information och pris bredvid varandra */
 .te-sort {
     display: flex;
     align-items: center;
