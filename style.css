@@ -364,7 +364,6 @@ main > section:first-child {
     display: flex;       /* Används för att placera bilderna brevid varandra */
     align-items: center; /* centrerar vertikalt */
     justify-content: center; /* centrerar horisontelt */
-    border-bottom: 1px solid #a45d33;
 }
 
 .kant {
@@ -431,6 +430,15 @@ main > section:first-child {
     align-items: center;
     justify-content: center;
     gap: 40px;
+    border-bottom: 1px solid #a45d33;
+}
+
+.bonavsnitt:last-child {
+    border-bottom: none;
+}
+
+main > section:first-child {
+    border-bottom: 1px solid #a45d33;
 }
 
 .bontext {
@@ -523,7 +531,7 @@ html {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 1rem;
+    gap: 1.5rem;
     list-style: none;
     padding: 0;
     margin: 0;
