@@ -418,6 +418,15 @@ main > section:first-child {
     align-items: center;
     justify-content: center;
     gap: 40px;
+    border-bottom: 1px solid #a45d33;
+}
+
+.bonavsnitt:last-child {
+    border-bottom: none;
+}
+
+main > section:first-child {
+    border-bottom: 1px solid #a45d33;
 }
 
 .bontext {
