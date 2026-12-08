@@ -492,7 +492,7 @@ html {
 .meny-nav a {
     display: inline-block;
     padding: 0.5rem 0.75rem;
-    border-radius: 0.9rem;
+    border-radius: 0.5rem;
     background-color: #a45d33;
     color: #fdf9f4;
     font-size: 14px;
