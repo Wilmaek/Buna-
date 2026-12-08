@@ -31,6 +31,8 @@ a {
 
 a:hover {
     color: var(--espresso);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 12px #00000038;
 }
 
 input {
@@ -341,10 +343,8 @@ main > section:first-child {
 }
 
 .engelskinformation {
-    text-align: left;
+    text-align: center;
     border-bottom: 1px solid #a45d33;
-    max-width: 500px;
-    margin: 0 auto;
 }
 
 .bilderomoss {
@@ -362,11 +362,9 @@ main > section:first-child {
     border-radius: 12px; /* Används för att göra rundade hörn på bilderna */
 }
 
-.footeromoss {
-    text-align: center;
-}
-
-.varabonorrubrik {
+.footeromoss,
+.varabonorrubrik
+ {
     text-align: center;
 }
 
@@ -377,34 +375,13 @@ main > section:first-child {
     line-height: 1.2;
 }
 
-.etiopienrubrik {
-    text-align: left;
-}
-
-.etiopienbeskrivning {
-    text-align: left;
-}
-
-.kenyarubrik {
-    text-align: left;
-}
-
-.kenyabeskrivning {
-    text-align: left;
-}
-
-.colombiarubrik {
-    text-align: left;
-}
-
-.colombiabeskrivning {
-    text-align: left;
-}
-
-.perurubrik {
-    text-align: left;
-}
-
+.etiopienrubrik, 
+.etiopienbeskrivning,
+.kenyarubrik,
+.kenyabeskrivning,
+.colombiarubrik,
+.colombiabeskrivning,
+.perurubrik,
 .perubeskrivning {
     text-align: left;
 }
@@ -513,7 +490,7 @@ MENY
 /* SIDRUBRIK */
 /* Justerar placeringen när man klickar på en menygenväg */
 html {
-    scroll-padding-top: 40px;
+    scroll-padding-top: 140px;
 }
 
 .sidrubrik {
@@ -542,7 +519,7 @@ html {
 .meny-nav a {
     display: inline-block;
     padding: 0.5rem 0.75rem;
-    border-radius: 0.9rem;
+    border-radius: 0.5rem;
     background-color: #a45d33;
     color: #fdf9f4;
     font-size: 14px;
@@ -552,7 +529,6 @@ html {
 
 .meny-nav a:hover {
     background-color: var(--espresso);
-    color: var(--latte);
     transform: translateY(-2px);
     box-shadow: 0 7px 12px #00000038;
 }
@@ -653,7 +629,7 @@ html {
     max-width: 850px;
     margin: 5px auto;
     padding: 15px 10px;
-    border-top: 1px solid #ddd9d5;
+    border-top: 1px solid #a45d33;
 }
 
 .kaffe-tillagg h3 {
