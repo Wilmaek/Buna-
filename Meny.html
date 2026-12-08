@@ -3,330 +3,245 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Buna´s meny</title>
+        <title>Bunas meny</title>
         <link rel="stylesheet" href="style.css">
     </head>
-<body>
-  <header>
-    <nav class="site-nav" aria-label="Huvudmeny">
-        <div class="nav-links">
-            <a href="index.html" aria-current="page">Startsida</a>
-            <a href="omoss.html">Om oss</a>
-            <a href="vara-bonor.html">Våra bönor</a>
-            <a href="Meny.html">Meny</a>
-        </div>
-        <img class="site-logo" src="Logo/BUNA_logo_transparent.png" alt="Buna" height="48">
-        <div class="nav-hours">
-            <strong>Öppettider</strong>
-            <span>Mån–fre: 07.30–18.00 · Lör–sön: 10.00–17.00</span>
-            <strong>Hitta hit</strong>
-            <span>Kaffegränd 4, 753 10 Uppsala</span>
-        </div>
-    </nav>
-    <h1 class="sidrubrik" id="Meny">Bunas meny</h1>
-    <nav class="meny-nav">
+  <body>
+    <header>
+      <nav class="site-nav" aria-label="Huvudmeny">
+          <div class="nav-links">
+              <a href="index.html">Startsida</a>
+              <a href="omoss.html">Om oss</a>
+              <a href="vara-bonor.html">Våra bönor</a>
+              <a href="Meny.html" aria-current="page">Meny</a>
+          </div>
+          <img class="site-logo" src="Logo/BUNA_logo_transparent.png" alt="Buna" height="48">
+          <div class="nav-hours">
+              <strong>Öppettider</strong>
+              <span>Mån–fre: 07.30–18.00 · Lör–sön: 10.00–17.00</span>
+              <strong>Hitta hit</strong>
+              <span>Kaffegränd 4, 753 10 Uppsala</span>
+          </div>
+      </nav>
+      <h1 class="sidrubrik" id="Meny">Bunas meny</h1>
+      <nav class="meny-nav">
         <ul>
-            <li>
-                <a href="#kaffe">
-                <span>Kaffe - bygg din kopp</span>
-                </a>
-            </li>
-            <li>
-                <a href="#matcha">
-                <span>Matcha och hojicha</span>
-                </a>
-            </li>
-            <li>
-                <a href="#fika">
-                <span>Fika</span>
-                </a>
-            </li>
-            <li>
-                <a href="#kaffebönor">
-                <span>Kaffebönor att ta med hem</span>
-                </a>
-            </li>
+          <li><a href="#kaffe">Kaffe – bygg din kopp</a></li>
+          <li><a href="#matcha">Matcha och hojicha</a></li>
+          <li><a href="#fika">Fika</a></li>
+          <li><a href="#kaffebönor">Kaffebönor att ta med hem</a></li>
         </ul>
-    </nav>
+      </nav>
     </header>
-    <main class="">
-        <section class="meny-area">
-
-            <section class="build-coffe" id="kaffe">
-                <h2 class="kaffe-rubrik">Kaffe - bygg din kopp</h2>
+    <main>
+        <div class="meny-area">
+          <!-- meny-area -->
+            <section id="kaffe">
+                <h2>Kaffe – bygg din kopp</h2>
                 <div class="kaffe-meny">
-                  <article class="kaffe-sort">
-                    <figure>
-                      <img src="Bilder/Etiopien-skål-påse.jpg" alt="Skål med kaffebönor från Etiopien" height="200" width="300">
-                    </figure>
+                  <article class="produkt">
+                    <img src="Bilder/Etiopien-skål-påse.jpg" alt="Skål med kaffebönor från Etiopien">
                     <h3>Etiopien – Sidama</h3>
-                    <div class="kaffe-pris">
-                      <span></span>
-                      <strong>55 kr</strong>
-                    </div>
+                    <p class="pris"><span></span>55 kr</p>
                   </article>
-                  <article class="kaffe-sort">
-                    <figure>
-                      <img src="Bilder/image (7).png" alt="Skål med kaffebönor från Kenya" height="200" width="300">
-                    </figure>
+                  <article class="produkt">
+                    <img src="Bilder/image (7).png" alt="Skål med kaffebönor från Kenya">
                     <h3>Kenya – Nyeri</h3>
-                    <div class="kaffe-pris">
-                      <span></span>
-                      <strong>49 kr</strong>
-                    </div>
+                    <p class="pris"><span></span>49 kr</p>
                   </article>
-                  <article class="kaffe-sort">
-                    <figure>
-                        <img src="Bilder/image (6).png" alt="Skål med kaffebönor från Colombia" height="200" width="300">
-                    </figure>
+                  <article class="produkt">
+                    <img src="Bilder/image (6).png" alt="Skål med kaffebönor från Colombia">
                     <h3>Colombia – Huila</h3>
-                    <div class="kaffe-pris">
-                      <span></span>
-                      <strong>45 kr</strong>
-                    </div>
+                    <p class="pris"><span></span>45 kr</p>
                   </article>
-                  <article class="kaffe-sort">
-                        <figure>
-                        <img src="Bilder/Peru-skål-påse.jpg" alt="Skål med kaffebönor från Peru" height="200" width="300">
-                      </figure>
-                      <h3>Peru – Cajamarca</h3>
-                      <div class="kaffe-pris">
-                        <span></span>
-                        <strong>45 kr</strong>
-                    </div>
+                  <article class="produkt">
+                    <img src="Bilder/Peru-skål-påse.jpg" alt="Skål med kaffebönor från Peru">
+                    <h3>Peru – Cajamarca</h3>
+                    <p class="pris"><span></span>45 kr</p>
                   </article>
                 </div>
                 <div class="kaffe-tillagg">
-                    <h3>Tillägg:</h3>
+                  <h3>Tillägg:</h3>
                     <ul>
                       <li>
-                        <span class="tillagg-namn">Stor kopp</span>
-                        <span class="tillagg-pris">+10 kr</span>
+                        <span>Stor kopp</span>
+                        <span class="tillagg-linje"></span>
+                        <strong>+10 kr</strong>
                       </li>
                       <li>
-                        <span class="tillagg-namn">Havre-, mandel- eller kokosmjölk</span>
-                        <span class="tillagg-pris">+5 kr</span>
+                        <span>Havre-, mandel- eller kokosmjölk</span>
+                        <span class="tillagg-linje"></span>
+                        <strong>+5 kr</strong>
                       </li>
                       <li>
-                        <span class="tillagg-namn">Extra shot</span>
-                        <span class="tillagg-pris">+8 kr</span>
+                        <span>Extra shot</span>
+                        <span class="tillagg-linje"></span>
+                        <strong>+8 kr</strong>
                       </li>
                     </ul>
                 </div>
-            </section> <!-- build-kaffe -->
+                <hr class="avdelare">
+            </section>
 
-            <section class="matcha-te" id="matcha">
-              <h2 class="matcha-rubrik">Matcha och hojicha</h2>
-                <div class="matcha-hojicha-meny">
-                  <!-- MATCHA -->
-                  <div class="te-grupp">
-                    <figure class="te-bild">
-                      <img src="Bilder/image (8).png" alt="Matcha i en keramisk kopp" height="300" width="200">
-                    </figure>
-                    <div class="te-produkter">
-                      <article class="te-sort">
-                        <div class="te-info">
-                          <h3>Matcha</h3>
-                          <p>Stenmalet japansk grönt te av ceremoniell kvalitet. Djup umami, frisk grönska och subtil sötma.</p>
-                        </div>
-                        <div class="te-pris">
-                          <span></span>
-                          <strong>52 kr</strong>
-                        </div>
-                      </article>
-                      <span class="delare"></span>
-                      <article class="te-sort">
-                        <div class="te-info">
-                          <h3>Matcha latte</h3>
-                          <p>Matcha med valfri mjölk.</p>
-                        </div>
-                        <div class="te-pris">
-                          <span></span>
-                          <strong>58 kr</strong>
-                        </div>                    
-                      </article>
-                    </div>
-                  </div>
-                    <!-- HOJICHA -->
-                  <div class="te-grupp">
-                    <figure class="te-bild">
-                      <img src="Bilder/hojitcha.png" alt="Hojicha i en keramisk skål" height="300" width="200">
-                    </figure>
-                    <div class="te-produkter">
-                      <article class="te-sort">
-                        <div class="te-info">
-                          <h3>Hojicha</h3>
-                          <p>Rostat japanskt grönt te med nötig arom och toner av kakao och mild karamell. Låg koffeinhalt.</p>
-                        </div>
-                        <div class="te-pris">
-                          <span></span>
-                          <strong>45 kr</strong>
-                        </div>
-                      </article>
-                      <span class="delare"></span>
-                      <article class="te-sort">
-                        <div class="te-info">
-                          <h3>Hojicha latte</h3>
-                          <p>Hojicha med valfri mjölk.</p>
-                        </div>
-                        <div class="te-pris">
-                          <span></span>
-                          <strong>52 kr</strong>
-                        </div>
-                      </article>
-                    </div>
+            <section id="matcha">
+              <h2>Matcha och hojicha</h2>
+              <div class="matcha-hojicha-meny">
+                <!-- MATCHA -->
+                <div class="te-grupp">
+                  <img src="Bilder/image (8).png" alt="Matcha i en keramisk kopp">
+                  <div class="te-produkter">
+                    <article class="te-sort">
+                      <div class="te-info">
+                        <h3>Matcha</h3>
+                        <p>Stenmalet japanskt grönt te av ceremoniell kvalitet. Djup umami, frisk grönska och subtil sötma.</p>
+                      </div>
+                        <p class="pris"><span></span>52 kr</p>
+                    </article>
+                    <span class="delare"></span>
+                    <article class="te-sort">
+                      <div class="te-info">
+                        <h3>Matcha latte</h3>
+                        <p>Matcha med valfri mjölk.</p>
+                      </div>
+                        <p class="pris"><span></span>58 kr</p>
+                    </article>
                   </div>
                 </div>
-                <!--- INGREDIENSER OCH INNEHÅLL -->  
-                <div class="te-ingredienser"> 
-                  <h3 class="">Ingredienser och innehåll:</h3>
-                  <p>Ingredienser: 100 % japanskt grönt te</p>
-                  <p>Innehåller: koffein (hojicha har låg halt)</p>
+                <!-- HOJICHA -->
+                <div class="te-grupp">
+                  <img src="Bilder/hojitcha.png" alt="Hojicha i en keramisk skål">
+                  <div class="te-produkter">
+                    <article class="te-sort">
+                      <div class="te-info">
+                        <h3>Hojicha</h3>
+                        <p>Rostat japanskt grönt te med nötig arom och toner av kakao och mild karamell. Låg koffeinhalt.</p>
+                      </div>
+                        <p class="pris"><span></span>45 kr</p>
+                    </article>
+                    <span class="delare"></span>
+                    <article class="te-sort">
+                      <div class="te-info">
+                        <h3>Hojicha latte</h3>
+                        <p>Hojicha med valfri mjölk.</p>
+                      </div>
+                        <p class="pris"><span></span>52 kr</p>
+                    </article>
+                  </div>
                 </div>
+              </div>
+              <!-- INGREDIENSER OCH INNEHÅLL -->  
+              <div class="te-ingredienser"> 
+                <h3>Ingredienser och innehåll:</h3>
+                <p>Ingredienser: 100 % japanskt grönt te</p>
+                <p>Innehåller: koffein (hojicha har låg halt)</p>
+              </div>
+              <hr class="avdelare">
             </section>
 
             <section class="fika" id="fika">
               <h2>Fika</h2>
-              <article class="fika-sort"> 
-                <figure>
-                  <img class="image" src="Bilder/image.png" alt="Fyllda dadlar med mörk choklad" height="300" width="200">
-                </figure>
+              <article class="produkt"> 
+                  <img src="Bilder/dadlar.png" alt="Fyllda dadlar med mörk choklad">
                 <div class="fika-info">
                   <h3>Fyllda dadlar med mörk choklad</h3>
                   <p>Dadlar med nötsmör, mörk choklad och hackade nötter.</p>
-                  <p><em>Ingredienser:</em> medjool dadlar, mandelsmör eller osötat jordnötssmör, mörk choklad (minst 70 % kakao), hackade nötter (pistage, mandel eller valnötter), flingsalt.</p>
+                  <p><em>Ingredienser:</em> medjooldadlar, mandelsmör eller osötat jordnötssmör, mörk choklad (minst 70 % kakao), hackade nötter (pistage, mandel eller valnötter), flingsalt.</p>
                   <p><em>Innehåller:</em> nötter, jordnötter.</p>
                 </div>
-                <div class="fika-pris">
-                  <span></span>
-                  <strong>35 kr</strong>
+                <p class="pris"><span></span>35 kr</p>
+              </article>
+              <article class="produkt">
+                  <img src="Bilder/rawfood.png" alt="Rawfood-chokladbollar i en skål">
+                <div class="fika-info">
+                  <h3>Rawfood-chokladboll</h3>
+                  <p>Dadlar, havre och rå kakao, utan tillsatt socker.</p>
+                  <p><em>Ingredienser:</em> urkärnade dadlar, havregryn eller mandelmjöl, rå kakao.</p>
+                  <p><em>Innehåller:</em> havre, mandel.</p>
                 </div>
+                  <p class="pris"><span></span>30 kr</p>
               </article>
-                <article class="fika-sort">
-                  <figure>
-                    <img src="Bilder/image (2).png" alt="Rawfood-chokladbollar i en skål" height="200" width="200">
-                  </figure>
-                  <div class="fika-info">
-                    <h3>Rawfood-chokladboll</h3>
-                    <p>Dadlar, havre och rå kakao, utan tillsatt socker.</p>
-                    <p><em>Ingredienser:</em> urkärnade dadlar, havregryn eller mandelmjöl, rå kakao.</p>
-                    <p><em>Innehåller:</em> havre, mandel.</p>
-                  </div>
-                  <div class="fika-pris">
-                    <span></span>
-                    <strong>30 kr</strong>
-                  </div>
-                </article>
-                <article class="fika-sort">
-                  <figure>
-                    <img src="Bilder/image (3).png" alt="Tre större chokladbollar på tallrik" height="200" width="200">
-                  </figure>
-                  <div class="fika-info">
-                    <h3>Chokladboll med espresso, glutenfri</h3>
-                    <p>Krämig choklad, rostad havre och en touch av espresso, rullad i kokos.</p>
-                    <p><em>Ingredienser:</em> glutenfritt havregryn, smör, kakao, espresso, vanilj, kokosflingor.</p>
-                    <p><em>Innehåller:</em> mjölk, kokos, koffein.</p>
-                  </div>
-                  <div class="fika-pris">
-                    <span></span>
-                    <strong>32 kr</strong>
-                  </div>
-                </article>
-                <article class="fika-sort">
-                  <figure>
-                    <img src="Bilder/image (4).png" alt="En bit nötpaj på en tallrik" height="200" width="200">
-                  </figure>
-                  <div class="fika-info">
-                    <h3>Nötpaj, glutenfri och laktosfri</h3>
-                    <p>Spröd och nötig paj med gyllene, karamellig fyllning.</p>
-                    <p><em>Ingredienser:</em> mandelmjöl, laktosfritt smör, valnötter, pekannötter, mandel, laktosfri grädde, lönnsirap, vanilj.</p>
-                    <p><em>Innehåller:</em> nötter, mjölkprotein.</p>
-                    <p><em>Vid allergi:</em> Laktosfritt smör och grädde innehåller fortfarande mjölkprotein, så nötpajen passar inte den som är allergisk mot mjölk.</p>
-                  </div>
-                  <div class="fika-pris">
-                    <span></span>
-                    <strong>55 kr</strong>
-                  </div>
-                </article>
-                <article class="fika-sort">
-                  <figure>
-                    <img src="Bilder/image (1).png" alt="Frysta brutna yougurtbark bitar med bär i" height="200" width="300">
-                  </figure>
-                  <div class="fika-info">
-                    <h3>Fryst yoghurt bark med bär</h3>
-                    <p>Kall och frisk yoghurt med färska bär och en touch av honung.</p>
-                    <p><em>Ingredienser:</em> naturell grekisk eller rysk yoghurt, en klick honung eller lönnsirap, färska bär (blåbär, hallon eller jordgubbar), chiafrön eller rostade kokosflingor.</p>
-                    <p><em>Innehåller:</em> mjölk, kokos.</p>
-                  </div>
-                  <div class="fika-pris">
-                    <span></span>
-                    <strong>35 kr</strong>
-                  </div>
+              <article class="produkt">
+                  <img src="Bilder/chokladbollar.png" alt="Tre större chokladbollar på tallrik">
+                <div class="fika-info">
+                  <h3>Chokladboll med espresso, glutenfri</h3>
+                  <p>Krämig choklad, rostad havre och en touch av espresso, rullad i kokos.</p>
+                  <p><em>Ingredienser:</em> glutenfritt havregryn, smör, kakao, espresso, vanilj, kokosflingor.</p>
+                  <p><em>Innehåller:</em> mjölk, kokos, koffein.</p>
+                </div>
+                  <p class="pris"><span></span>32 kr</p>
               </article>
-            </section> <!--fika-->
+              <article class="produkt">
+                  <img src="Bilder/nötpaj.png" alt="En bit nötpaj på en tallrik">
+                <div class="fika-info">
+                  <h3>Nötpaj, glutenfri och laktosfri</h3>
+                  <p>Spröd och nötig paj med gyllene, karamellig fyllning.</p>
+                  <p><em>Ingredienser:</em> mandelmjöl, laktosfritt smör, valnötter, pekannötter, mandel, laktosfri grädde, lönnsirap, vanilj.</p>
+                  <p><em>Innehåller:</em> nötter, mjölkprotein.</p>
+                  <p><em>Vid allergi:</em> Laktosfritt smör och grädde innehåller fortfarande mjölkprotein, så nötpajen passar inte den som är allergisk mot mjölk.</p>
+                </div>
+                  <p class="pris"><span></span>55 kr</p>
+              </article>
+              <article class="produkt">
+                  <img src="Bilder/yoghurtbark.png" alt="Frysta yougurtbarkbitar med bär">
+                <div class="fika-info">
+                  <h3>Fryst yoghurtbark med bär</h3>
+                  <p>Kall och frisk yoghurt med färska bär och en touch av honung.</p>
+                  <p><em>Ingredienser:</em> naturell grekisk eller rysk yoghurt, en klick honung eller lönnsirap, färska bär (blåbär, hallon eller jordgubbar), chiafrön eller rostade kokosflingor.</p>
+                  <p><em>Innehåller:</em> mjölk, kokos.</p>
+                </div>
+                  <p class="pris"><span></span>35 kr</p>
+              </article>
+            </section>
+            <hr class="avdelare">
             
             <section class="kaffe-bonor" id="kaffebönor">
-              <h2 class="kaffe-rubrik">Kaffebönor att ta med hem</h2>
+              <h2>Kaffebönor att ta med hem</h2>
                 <div class="kaffe-meny">
-                  <article class="kaffe-sort">
-                    <figure>
+                  <article class="produkt">
                       <img src="Bilder/etiopien.jpg" alt="Påse med kaffebönor från Etiopien" >
-                    </figure>
                     <div class="kaffe-info">
                       <h3>Etiopien – Sidama</h3>
-                      <p>250g</p>
+                      <p>250 g</p>
                     </div>
-                    <div class="kaffe-pris">
-                      <span></span>
-                      <strong>189 kr</strong>
-                    </div>
+                    <p class="pris"><span></span>189 kr</p>
                   </article>
-                  <article class="kaffe-sort">
-                    <figure>
+                  <article class="produkt">
                       <img src="Bilder/13_Nyeri_Pase.png" alt="Påse med kaffebönor från Kenya">
-                    </figure>
                     <div class="kaffe-info">
                       <h3>Kenya – Nyeri</h3>
-                      <p>250g</p>
+                      <p>250 g</p>
                     </div>
-                    <div class="kaffe-pris">
-                      <span></span>
-                      <strong>179 kr</strong>
-                    </div>
+                    <p class="pris"><span></span>179 kr</p>
                   </article>
-                  <article class="kaffe-sort">
-                    <figure>
+                  <article class="produkt">
                       <img src="Bilder/14_Huila_Pase2.png" alt="Påse med kaffebönor från Colombia">
-                    </figure>
                     <div class="kaffe-info">
                       <h3>Colombia – Huila</h3>
-                      <p>250g</p>
+                      <p>250 g</p>
                     </div>
-                    <div class="kaffe-pris">
-                      <span></span>
-                      <strong>159 kr</strong>
-                    </div>
+                    <p class="pris"><span></span>159 kr</p>
                   </article>
-                  <article class="kaffe-sort">
-                    <figure>
+                  <article class="produkt">
                       <img src="Bilder/15_Cajamarca_Pase.png" alt="Påse med kaffebönor från Peru">
-                    </figure>
                     <div class="kaffe-info">
                       <h3>Peru – Cajamarca</h3>
-                      <p>250g</p>
+                      <p>250 g</p>
                     </div>
-                    <div class="kaffe-pris">
-                      <span></span>
-                      <strong>149 kr</strong>
-                      </div>
+                    <p class="pris"><span></span>149 kr</p>
                   </article>
                 </div>
+<<<<<<< HEAD
             </section> <!--kaffe-bonor-->
         </section> <!--meny-area-->
              
+=======
+            </section>
+          </div>
+        <!--Bilderna är genererade med hjälp av Google Stitch och bearbetade med Microsoft CoPilot samt Windows CoPilot-->
+>>>>>>> d3262894aeb1b893788e939f2284a38090190886
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <section aria-labelledby="kontakt">
             <h2 id="kontakt">Hitta hit och kontakt</h2>
             <address>
