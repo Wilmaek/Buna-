@@ -66,6 +66,19 @@ main > section:first-child {
     background-color: var(--cream);
 }
 
+.home-page {
+    --divider: var(--caramel);
+}
+
+.home-page .nav-hours,
+.home-page input {
+    border-color: var(--caramel);
+}
+
+.home-page .coffee-steps li {
+    border: 1px solid var(--caramel);
+}
+
 .home-page main p {
     max-width: 500px;
     margin: 0 auto 1.5rem;
