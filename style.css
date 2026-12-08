@@ -485,7 +485,7 @@ html {
 .meny-nav {
     margin: 25px auto 50px;
     padding-bottom: 80px;
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
 /* Placerar knapparna på en rad och centrerar dem */
@@ -541,7 +541,7 @@ html {
     max-width: 935px;
     margin: 25px auto 5px;
     border: none;
-    border-top: 1px solid #ddd9d5;
+    border-top: 1px solid #a45d33;
 }
 
 /* PRODUKTER - kaffe, fika och bönor */
@@ -550,7 +550,7 @@ html {
     align-items: center;
     gap: 25px;
     padding: 15px 10px;
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
 .produkt:last-child {
@@ -605,7 +605,7 @@ html {
 
 .pris span {
     flex: 1;
-    border-bottom: 2px dotted #c08a58;
+    border-bottom: 2px dotted #a45d33;
 }
 
 /* KAFFETILLÄGG */
@@ -639,7 +639,7 @@ html {
 
 .tillagg-linje {
     width: 35px;
-    border-bottom: 2px dotted #c08a58;
+    border-bottom: 2px dotted #a45d33;
 }
 
 /* MATCHA OCH HOJICHA */
@@ -647,7 +647,7 @@ html {
     display: flex;
     gap: 25px;
     padding: 15px 10px;
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
 .te-grupp img {
@@ -680,7 +680,7 @@ html {
 }
 
 .delare {
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
 .te-ingredienser {
@@ -714,6 +714,6 @@ html {
 /* SIDFOT */
 footer {
     margin-top: 60px;
-    border-top: 1px solid #ddd9d5;
+    border-top: 1px solid #a45d33;
     padding: 20px;
 }
