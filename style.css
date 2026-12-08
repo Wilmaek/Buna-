@@ -31,6 +31,8 @@ a {
 
 a:hover {
     color: var(--espresso);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 12px #00000038;
 }
 
 input {
@@ -461,7 +463,7 @@ MENY
 /* SIDRUBRIK */
 /* Justerar placeringen när man klickar på en menygenväg */
 html {
-    scroll-padding-top: 40px;
+    scroll-padding-top: 140px;
 }
 
 .sidrubrik {
@@ -490,7 +492,7 @@ html {
 .meny-nav a {
     display: inline-block;
     padding: 0.5rem 0.75rem;
-    border-radius: 0.9rem;
+    border-radius: 0.5rem;
     background-color: #a45d33;
     color: #fdf9f4;
     font-size: 14px;
@@ -500,7 +502,6 @@ html {
 
 .meny-nav a:hover {
     background-color: var(--espresso);
-    color: var(--latte);
     transform: translateY(-2px);
     box-shadow: 0 7px 12px #00000038;
 }
