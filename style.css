@@ -265,7 +265,7 @@ main > section:first-child {
     gap: 0.5rem;
     padding: 0.5rem 1rem;
     background-color: var(--cream);
-    border-bottom: 1px solid var(--divider);
+    border-bottom: 1px solid var(--caramel);
     transition: padding 250ms ease;
 }
 
