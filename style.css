@@ -413,12 +413,9 @@ main > section:first-child {
     display: flex; /*placerar smakerna bredvid varandra*/
     justify-content: center;
     gap: 25px; /*mellanrum mellan rutorna*/
-    margin-top: 20px 0; /*avstånd från ovan samt höger/vänster*/
+    margin: 30px 0 15px; 
 }
 
-.smaker + img {
-    margin-top: 20px; /*avstånd från bilderna*/
-}
 
 .smaker span {
     background-color: #a45d33;
@@ -438,6 +435,36 @@ main > section:first-child {
 .smaker span {
     position: relative;
 }
+
+.bonavsnitt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.bontext {
+    width: 50%;
+}
+
+
+.bonbilder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bildrad {
+    display: flex;
+    gap: 10px;
+}
+
+.bildrad img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+}
+
 
 @media (prefers-reduced-motion: reduce) {
     .site-nav,
