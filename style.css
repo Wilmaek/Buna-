@@ -7,7 +7,15 @@
     --cinnamon: #c08a58;
     --latte: #fdf9f4;
     --cream: #f7f3ee;
+<<<<<<< HEAD
+<<<<<<< HEAD
+    --divider:;
+=======
     --divider: #a45d33;
+>>>>>>> 2368cc677d76505905ca1700a6adddf2503d1e32
+=======
+    --divider: #a45d33;
+>>>>>>> 2368cc677d76505905ca1700a6adddf2503d1e32
 }
 
 body {
