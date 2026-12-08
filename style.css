@@ -343,10 +343,8 @@ main > section:first-child {
 }
 
 .engelskinformation {
-    text-align: left;
+    text-align: center;
     border-bottom: 1px solid #a45d33;
-    max-width: 500px;
-    margin: 0 auto;
 }
 
 .bilderomoss {
