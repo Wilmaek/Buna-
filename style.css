@@ -366,9 +366,8 @@ main > section:first-child {
     text-align: center;
 }
 
-
 .varabonorrubrik {
-text-align: center;
+    text-align: center;
 }
 
 .varabonorbeskrivning {
@@ -484,6 +483,8 @@ text-align: center;
 MENY
 ================ */
 
+/* SIDRUBRIK */
+/* Justerar placeringen när man klickar på en menygenväg */
 html {
     scroll-padding-top: 40px;
 }
@@ -493,15 +494,14 @@ html {
     text-align: center;
 }
 
-/* Menyn högst upp */
+/* Knappmenyn högst upp */
 .meny-nav {
     margin: 25px auto 50px;
-    width: 100%;
     padding-bottom: 80px;
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
-/* Lista med navigeringsknappar */
+/* Placerar knapparna på en rad och centrerar dem */
 .meny-nav ul {
     display: flex;
     justify-content: center;
@@ -516,11 +516,11 @@ html {
     display: inline-block;
     padding: 0.5rem 0.75rem;
     border-radius: 0.9rem;
-    background-color: var(--caramel);
-    color: var(--latte);
+    background-color: #a45d33;
+    color: #fdf9f4;
     font-size: 14px;
     text-decoration: none;
-    transition: transform 0.2s ease, color 0.2s ease;
+    transition: 0.2s ease;
 }
 
 .meny-nav a:hover {
@@ -530,127 +530,103 @@ html {
     box-shadow: 0 7px 12px #00000038;
 }
 
+/* Visar vilken knapp som är markerad vid tangentbordsnavigering */
 .meny-nav a:focus-visible {
     outline: 3px solid var(--espresso);
     outline-offset: 3px;
 }
 
-/* KAFFEMENY - BYGG DIN KOPP */
-.kaffe-rubrik {
+/* GEMENSAMT FÖR HELA MENYN */
+.meny-area h2 {
     text-align: center;
     color: #2e1c14;
     margin-bottom: 30px;
 }
 
-/* Hela kaffemenyn */
-.kaffe-meny {
+.kaffe-meny,
+.matcha-hojicha-meny,
+.fika {
     max-width: 850px;
     margin: 0 auto;
 }
 
-/* Varje kaffesort */
-.kaffe-sort {
+.avdelare {
+    max-width: 935px;
+    margin: 25px auto 5px;
+    border: none;
+    border-top: 1px solid #a45d33;
+}
+
+/* PRODUKTER - kaffe, fika och bönor */
+.produkt {
     display: flex;
     align-items: center;
     gap: 25px;
     padding: 15px 10px;
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
-.kaffe-sort:last-child {
+.produkt:last-child {
     border-bottom: none;
 }
 
-/* Bilder */
-.kaffe-sort figure {
-    margin: 0;
+.produkt img {
     width: 180px;
     height: 80px;
-    flex-shrink: 0;
-}
-
-.kaffe-sort img {
-    width: 100%;
-    height: 100%;
     object-fit: cover;
     border-radius: 6px;
 }
 
-.kaffe-sort h3 {
-    font-weight: normal;
+.fika img {
+    height: 150px;
 }
 
-/* Kaffepåsarnas bilder */
-.kaffe-bonor .kaffe-meny figure {
-    width: 180px;
+.kaffe-bonor img {
     height: 110px;
-    margin: 0;
-    flex-shrink: 0;
 }
 
-.kaffe-bonor .kaffe-meny img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 6px;
-}
-
-.kaffe-info {
+/* TEXT OCH RUBRIKER */
+.kaffe-info,
+.te-info,
+.fika-info {
     flex: 1;
     min-width: 0;
     text-align: left;
 }
 
-/* Kaffets namn */
-.kaffe-info h3 {
-    color: #2e1c14;
+.produkt h3,
+.te-info h3 {
+    margin: 0 0 5px;
     font-family: 'Playfair Display', Georgia, serif;
     font-size: 19px;
     font-weight: normal;
-    margin: 0 0 5px;
+    color: #2e1c14;
 }
 
-.kaffe-info p {
-    margin: 0;
-    font-size: 13px;
-}
-
-/* Prickad linje och pris */
-.kaffe-pris {
+/* PRIS */
+.pris {
     display: flex;
     align-items: center;
-    gap: 90px;
-    margin-left: auto;
-    min-width: 350px;
-}
-
-.kaffe-pris span {
-    flex: 1;
-    border-bottom: 2px dotted #c08a58;
-}
-
-.kaffe-pris strong {
-    color: #2e1c14;
+    gap: 70px;
+    min-width: 270px;
+    margin: 0 0 0 auto;
     font-size: 17px;
+    font-weight: bold;
+    color: #2e1c14;
     white-space: nowrap;
 }
 
-/* Tillägg */
+.pris span {
+    flex: 1;
+    border-bottom: 2px dotted #a45d33;
+}
+
+/* KAFFETILLÄGG */
 .kaffe-tillagg {
     max-width: 850px;
     margin: 5px auto;
     padding: 15px 10px;
     border-top: 1px solid #ddd9d5;
-    border-bottom: none;
-    position: relative;
-}
-
-.kaffe-tillagg::after {
-    content: "";
-    display: block;
-    width: 110%;
-    border-bottom: 1px solid #ddd9d5;
-    margin: 40px 0 0 -5%;
 }
 
 .kaffe-tillagg h3 {
@@ -674,88 +650,26 @@ html {
     white-space: nowrap;
 }
 
-/* Tilläggets pris */
-.tillagg-pris {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    font-weight: bold;
-}
-
-.tillagg-pris::before {
-    content: "";
+.tillagg-linje {
     width: 35px;
-    border-bottom: 1.5px dotted #c08a58;
-}
-
-@media (max-width: 600px) {
-    .kaffe-sort {
-        gap: 12px;
-        padding: 12px 5px;
-    }
-
-    .kaffe-bild {
-        width: 90px;
-        height: 75px;
-    }
-
-    .kaffe-sort h3 {
-        font-size: 15px;
-    }
-
-    .kaffe-pris {
-        min-width: 85px;
-        gap: 6px;
-    }
-
-    .kaffe-pris strong {
-        font-size: 14px;
-    }
-
-    .kaffe-tillagg ul {
-        flex-direction: column;
-    }
+    border-bottom: 2px dotted #a45d33;
 }
 
 /* MATCHA OCH HOJICHA */
-
-.matcha-rubrik {
-    text-align: center;
-    color: #2e1c14;
-    margin-bottom: 30px;
-}
-
-/* Hela te-menyn */
-.matcha-hojicha-meny {
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-/* Bildgrupperna */
 .te-grupp {
     display: flex;
-    align-items: stretch;
     gap: 25px;
     padding: 15px 10px;
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
-/* Bilderna */
-.te-bild {
+.te-grupp img {
     width: 180px;
     height: 150px;
-    margin: 0;
-    flex-shrink: 0;
-}
-
-.te-bild img {
-    width: 100%;
-    height: 100%;
     object-fit: cover;
     border-radius: 6px;
 }
 
-/* De två dryckerna */
 .te-produkter {
     display: flex;
     flex-direction: column;
@@ -765,28 +679,11 @@ html {
     gap: 20px;
 }
 
-/* Varje dryck */
 .te-sort {
     display: flex;
     align-items: center;
     gap: 10px;
     flex: 1;
-    min-width: 0;
-}
-
-/* Namn och beskrivning */
-.te-info {
-    flex: 1;
-    min-width: 0;
-    text-align: left;
-}
-
-.te-info h3 {
-    margin: 0 0 5px;
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 19px;
-    font-weight: normal;
-    color: #2e1c14;
 }
 
 .te-info p {
@@ -795,44 +692,14 @@ html {
     max-width: 300px;
 }
 
-/* Prickad linje och pris */
-.te-pris {
-    display: flex;
-    align-items: center;
-    gap: 70px;
-    margin-left: auto;
-    min-width: 270px;
-}
-
-.te-pris span {
-    flex: 1;
-    border-bottom: 2px dotted #c08a58;
-}
-
-.te-pris strong {
-    color: #2e1c14;
-    font-size: 17px;
-    white-space: nowrap;
-}
-
 .delare {
-    border-bottom: 1px solid #ddd9d5
+    border-bottom: 1px solid #a45d33;
 }
 
 .te-ingredienser {
     max-width: 850px;
     margin: 1px auto;
     padding: 15px 10px;
-    border-bottom: none;
-    position: relative;
-}
-
-.te-ingredienser::after {
-    content: "";
-    display: block;
-    width: 110%;
-    border-bottom: 1px solid #ddd9d5;
-    margin: 40px 0 0 -5%;
 }
 
 .te-ingredienser h3 {
@@ -845,106 +712,21 @@ html {
     font-size: 14px;
 }
 
-@media (max-width: 700px) {
-    .te-grupp {
-        gap: 12px;
-        padding: 12px 5px;
-    }
-
-    .te-bild {
-        width: 110px;
-        height: 150px;
-    }
-
-    .te-sort {
-        gap: 8px;
-    }
-
-    .te-info h3 {
-        font-size: 16px;
-    }
-
-    .te-info p {
-        font-size: 13px;
-    }
-
-    .te-pris {
-        min-width: 85px;
-        gap: 8px;
-    }
-
-    .te-pris strong {
-        font-size: 14px;
-    }
-}
-
 /* FIKA */
-
-.fika {
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-/* Varje vika produkt */
-.fika-sort {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    padding: 15px 10px;
-    border-bottom: 1px solid #ddd9d5;
-}
-
-/* Bilderna */
-.fika-sort figure {
-    width: 180px;
-    height: 150px;
-    margin: 0;
-    flex-shrink: 0;
-}
-
-.fika-sort img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 6px;
-}
-
-/* Produktnamn och beskrivning */
-.fika-info {
-    flex: 1;
-    min-width: 0;
-    text-align: left;
-}
-
-.fika-info h3 {
-    margin: 0 0 15px;
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 19px;
-    font-weight: normal;
-    color: #2e1c14;
-}
-
 .fika-info p {
     margin: 0 0 8px;
     font-size: 13px;
 }
 
-/* Prickad linje och pris */
-.fika-pris {
-    display: flex;
-    align-items: center;
-    gap: 70px;
-    margin-left: auto;
-    min-width: 270px;
+/* KAFFEBÖNOR */
+.kaffe-info p {
+    margin: 0;
+    font-size: 13px;
 }
 
-.fika-pris span {
-    flex: 1;
-    border-bottom: 2px dotted #c08a58;
-}
-
-.fika-pris strong {
-    color: #2e1c14;
-    font-size: 17px;
-    white-space: nowrap;
+/* SIDFOT */
+footer {
+    margin-top: 60px;
+    border-top: 1px solid #a45d33;
+    padding: 20px;
 }
