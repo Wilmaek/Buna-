@@ -313,25 +313,32 @@ main > section:first-child {
 }
 
 .bunabeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
+    border-bottom: 1px solid #a45d33;
+    max-width: 500px;
+    margin: 0 auto;
+
 }
 
 .engelskbeskrivning {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
+    border-bottom: 1px solid #a45d33;
+    max-width: 500px;
+    margin: 0 auto;
 }
 
 .engelskinformation {
-    text-align: center;
-    border-bottom: 1px solid #ddd9d5;
+    text-align: left;
+    border-bottom: 1px solid #a45d33;
+    max-width: 500px;
+    margin: 0 auto;
 }
 
 .bilderomoss {
     display: flex;       /* Används för att placera bilderna brevid varandra */
     align-items: center; /* centrerar vertikalt */
     justify-content: center; /* centrerar horisontelt */
-    border-bottom: 1px solid #ddd9d5;
+    border-bottom: 1px solid #a45d33;
 }
 
 .kant {
@@ -343,7 +350,7 @@ main > section:first-child {
 }
 
 .footeromoss {
-    align-items: center;
+    text-align: center;
 }
 
 
